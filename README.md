@@ -1,16 +1,26 @@
-# React + Vite
-not: arayüzü kaldırmak için: npm run dev
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# 🚀 Staj Başvuru Takip Sistemi - Frontend
 
-Currently, two official plugins are available:
+Bu proje, staj başvurularını düzenli bir şekilde takip etmek için geliştirilmiş Full-Stack bir web uygulamasının **Ön Yüz (Frontend)** kısmıdır. Kullanıcıların yeni başvurular ekleyebileceği, mülakat ve değerlendirme durumlarını listeleyebileceği modern bir arayüz sunar.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 💻 Kullanılan Teknolojiler
+* **Kütüphane:** React
+* **Geliştirme Ortamı:** Vite
+* **Veri İletişimi:** Fetch API (RESTful)
+* **Canlı Yayın (Deployment):** Vercel
 
-## React Compiler
+## ✨ Özellikler
+* Canlı veritabanı (Clever Cloud MySQL) ile entegre çalışan arka plana anlık veri gönderme.
+* Yeni staj başvurusu (Şirket adı, program, durum, notlar) ekleme formu.
+* React State yönetimi ile sayfa yenilenmeden güncellenen dinamik tablo yapısı.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🔗 Bağlantılar
+* **Canlı Site (Demo):** [Vercel Linkini Buraya Yapıştır]
+* **Backend API Reposu:** [Backend GitHub Linkini Buraya Yapıştır]
 
-## Expanding the ESLint configuration
+## ⚙️ Kurulum (Yerelde Çalıştırmak İçin)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Projeyi kendi bilgisayarınızda çalıştırmak isterseniz şu adımları izleyebilirsiniz:
+
+1. Repoyu bilgisayarınıza klonlayın:
+   ```bash
+   git clone [https://github.com/KULLANICI_ADIN/staj-takip-frontend.git](https://github.com/KULLANICI_ADIN/staj-takip-frontend.git)
